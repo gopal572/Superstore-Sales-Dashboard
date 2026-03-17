@@ -11,4 +11,7 @@ This project is a Sales analysis Dashboard built using Power BI.
 - Power BI
 - Data Visualization
 
-## Dashboard Preview:<img width="1134" height="343" alt="Dasboard" src="https://github.com/user-attachments/assets/4681cd59-e4e1-481f-ab20-17a856298cf9" />
+Updated dashboard with improved design and interactivity (slicers, alignment,shadow).
+
+## Dashboard Preview:<img width="631" height="342" alt="Dashboard 2" src="https://github.com/user-attachments/assets/5e8f37a6-3282-44c0-86c2-cdb3f6a58402" />
+
